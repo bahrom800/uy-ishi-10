@@ -1,0 +1,59 @@
+header{
+    background-color: #1f1f1f;
+    
+    padding-top: 15px;
+    padding-bottom: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar--menus{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.navbar--menus li a{
+    color: #FFFFFF8C;
+}
+.navbar--btns{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.btn1{
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+.btn2{
+    background-color: #FF6E30;
+    color: white;
+    border: none;
+    width: 118px;
+    height: 48px;
+    border-radius: 8px;
+}
+.toogle{
+    width: 30px;
+    border-radius: 50px;
+    display: none;
+}
+@media (max-width:740px) {
+    .navbar--menus{
+        display: none;
+    }
+    .toogle{
+        display: block;
+    }
+    
+}
+@media (max-width:444px) {
+    .navbar--btns{
+        display: none;
+    }
+}

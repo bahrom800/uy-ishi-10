@@ -1,0 +1,70 @@
+#tools{
+    background-color:#1f1f1f;
+    padding-top: 150px;
+}
+.tools--popular{
+ text-align: center;
+}
+.tools--title{
+    color: white;
+    font-size: 32px;
+}
+.tools--p{
+    color: #FFFFFF8C;
+    font-size: 18px;
+    margin-top: 25px;
+}
+.tools--card{
+    max-width: 392px;
+        height: 294px;
+
+        border-radius: 15px;
+}
+.tools--figma{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 31px;
+}
+.tools--figma h4{
+ color: #FFFFFFC7;
+}
+.tools--figma p{
+    color: #FFA5378C;
+}
+.tools--titl{
+    color: #FFFFFF8C;
+    margin-bottom: 30px;
+}
+.tools--cards{
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    margin-top: 90px;
+}
+.load-more{
+    background-color: transparent;
+    font-family: Poppins;
+        font-weight: 500;
+        font-size: 20px;
+        border: 1px solid gray;
+        color: #FF6E30;
+        width: 160px;
+        height: 50px;
+        border-radius: 8px;
+    margin-left: 43%;
+
+}
+@media (max-width:740px) {
+     .tools--cards{
+        display: grid;
+            grid-template-columns: 2fr 2fr;
+     }
+}
+@media (max-width:566px) {
+    .tools--cards {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+}
