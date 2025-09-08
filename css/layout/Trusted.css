@@ -2,12 +2,18 @@
     background-color: #1f1f1f;
     padding-top: 200px;
     padding-bottom: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 .Trusted--title{
     text-align: center;
     color: #FFFFFFCC;
     margin-bottom: 55px;
     font-size: 25px;
+}
+.imagese{
+    margin-left: 15px;
+    margin-bottom: 7px;
 }
 .Trusted--logo{
     display: grid;
